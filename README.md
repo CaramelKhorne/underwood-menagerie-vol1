@@ -1,15 +1,38 @@
-# Underwood: Menagerie of Mayhem #1 — Daggerheart / Foundryborne
+# Underwood: Menagerie of Mayhem #1 — Foundryborne Daggerheart
 
-An unofficial Foundry VTT module conversion of the adversaries in *Menagerie of Mayhem #1* by Mike Underwood.
+An **unofficial, personal-use conversion** of 35 adversaries and 145 individual features from *Menagerie of Mayhem #1*, for Foundry VTT v14 and the Foundryborne Daggerheart system (`daggerheart`).
 
-**Original material:** Adversary writing and design by Mike Underwood. Interior and cover artwork by Tania Herrero; cover design and additional artwork by Andrew Bauman. Daggerheart and its trademarks belong to their respective owners. This conversion is not an official Darrington Press or Critical Role product.
+## Source attribution
 
-**Install:** In Foundry, choose **Add-on Modules → Install Module → Manifest URL**, and use:
+- **Original adversary design and writing:** Mike Underwood.
+- **Original cover and interior artwork:** Tania Herrero.
+- **Original cover design and additional artwork:** Andrew Bauman.
+- This conversion is not official Darrington Press or Critical Role content.
+
+The module includes a world Actor compendium importer, Tiers 1–4, native attacks and feature entries, 35 circular transparent PNG tokens, selected illustrations, and GM-managed boss phase transitions. It does not fully automate multi-target effects or countdowns.
+
+## Install by Foundry manifest
+
+Once the ZIP is uploaded in this repository, paste this URL into **Foundry Setup → Add-on Modules → Install Module → Manifest URL**:
 
 `https://raw.githubusercontent.com/CaramelKhorne/underwood-menagerie-vol1/main/module.json`
 
-Enable the module in a world using the Foundryborne `daggerheart` system. A GM entering that world creates and fills the world compendium **Underwood: Menagerie of Mayhem #1** with 35 adversaries and 145 ability features. Tokens are circular, transparent PNGs; any manual phase transitions and countdown abilities remain under GM control.
+The manifest downloads `underwood-menagerie-vol1-v1.0.1.zip` from this repository. **Until that ZIP exists in the repository root, the manifest installation will fail.** The ZIP is prepared, but needs uploading separately.
 
-**Package:** The manifest and installable ZIP are committed to this repository. The ZIP includes the import script, adversary data, tokens, portraits, and further instructions. The folder name and module ID are both `underwood-menagerie-vol1`.
+After installing, activate the module in a world using Foundryborne Daggerheart. A GM entering the world automatically creates the **Underwood: Menagerie of Mayhem #1** world Actor compendium.
 
-**Copyright / sharing:** Ownership of the source PDF does not necessarily grant redistribution rights. This repository is public and its contents can be downloaded by anyone. Please respect the creator’s licensing and attribution terms.
+## Finish publishing the ZIP
+
+1. Open [Add file → Upload files](https://github.com/CaramelKhorne/underwood-menagerie-vol1/upload/main) on this repository.
+2. Upload the prebuilt file named exactly `underwood-menagerie-vol1-v1.0.1.zip`, without renaming it.
+3. Commit the upload to `main`.
+4. Then install by manifest URL above.
+
+The ZIP contains `underwood-menagerie-vol1/module.json`, alongside `scripts/import.mjs`, `data/adversaries.json`, and `art/`. The contained folder and module ID match exactly.
+
+## Notes
+
+- On first activation, the module imports only missing adversaries, preserving any edits to existing compendium actors.
+- Manual reimport (GM browser console): `await game.menagerieOfMayhem.importMissing()`
+- Artwork and rules text remain credited to the original creators. A public GitHub repository allows others to access files; possessing a PDF does not necessarily confer redistribution rights.
+- Not verified in a live Foundry installation; perform a test import before a game session.
