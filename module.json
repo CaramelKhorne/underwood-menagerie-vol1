@@ -1,12 +1,11 @@
 {
   "id": "underwood-menagerie-vol1",
   "title": "Underwood: Menagerie of Mayhem #1",
-  "description": "35 adversaries from Mike Underwood's Menagerie of Mayhem #1, imported as native Foundryborne Daggerheart actors into a world compendium. Includes individual features, attacks, experiences, horde data, phase references, and transparent VTT tokens.",
-  "version": "1.0.1",
+  "description": "35 adversaries from Mike Underwood's Menagerie of Mayhem #1 for Foundryborne Daggerheart, with native actor features and transparent tokens. Version 1.0.2 fixes seven Very Close-range adversaries missing from earlier imports.",
+  "version": "1.0.2",
   "authors": [
     {
       "name": "Mike Underwood",
-      "url": "https://www.daggerheart.com",
       "flags": {
         "note": "Original adversary design and writing"
       }
@@ -44,5 +43,5 @@
   },
   "url": "https://github.com/CaramelKhorne/underwood-menagerie-vol1",
   "manifest": "https://raw.githubusercontent.com/CaramelKhorne/underwood-menagerie-vol1/main/module.json",
-  "download": "https://raw.githubusercontent.com/CaramelKhorne/underwood-menagerie-vol1/main/underwood-menagerie-vol1-v1.0.1.zip"
+  "download": "https://raw.githubusercontent.com/CaramelKhorne/underwood-menagerie-vol1/main/underwood-menagerie-vol1-v1.0.2.zip"
 }
