@@ -1,44 +1,15 @@
-# Underwood: Menagerie of Mayhem #1 — Foundryborne Daggerheart
+# Fear Me! — Villains and My Army (Foundryborne Daggerheart)
 
-An **unofficial, personal-use conversion** of 35 adversaries and 145 individual features from *Menagerie of Mayhem #1*, for Foundry VTT v14 and the Foundryborne Daggerheart system (`daggerheart`).
+Foundry VTT v14 add-on for the Foundryborne `daggerheart` game system.
 
-## Source attribution
+**Contents:** 103 adversary actors, 305 individual features, 103 portrait WEBP images and 103 circular PNG tokens with true alpha transparency. Includes 20 named villain and lieutenant statblocks, a Gujara-Morkheg colossus framework and five body-part actors, 49 faction adversaries, and 28 generic templates.
 
-- **Original adversary design and writing:** Mike Underwood.
-- **Original cover and interior artwork:** Tania Herrero.
-- **Original cover design and additional artwork:** Andrew Bauman.
-- This conversion is not official Darrington Press or Critical Role content.
+The full module source and art are included in the versioned ZIP archive. Unzip to `Data/modules/fear-me-and-my-army/` or install from Foundry Setup using the manifest URL:
 
-The module includes a world Actor compendium importer, Tiers 1–4, native attacks and feature entries, 35 circular transparent PNG tokens, selected illustrations, and GM-managed boss phase transitions. It does not fully automate multi-target effects or countdowns.
+`https://raw.githubusercontent.com/CaramelKhorne/underwood-menagerie-vol1/fear-me-and-my-army/module.json`
 
-## Install by Foundry manifest
+**Important:** The archive `fear-me-and-my-army-v1.0.0.zip` must be uploaded to the root of this branch before the manifest can install the module. Once uploaded, the ZIP must contain exactly one root folder named `fear-me-and-my-army`, matching the manifest `id`.
 
-Once the ZIP is uploaded in this repository, paste this URL into **Foundry Setup → Add-on Modules → Install Module → Manifest URL**:
+This module creates a world Actor compendium on startup as GM and only imports missing actors, preserving existing customizations. Complex Fear moves, countdowns, alternate phases and special boss mechanics remain GM-adjudicated.
 
-`https://raw.githubusercontent.com/CaramelKhorne/underwood-menagerie-vol1/main/module.json`
-
-The manifest downloads `underwood-menagerie-vol1-v1.0.2.zip` from this repository. **Until that ZIP exists in the repository root, the manifest installation will fail.** The ZIP is prepared, but needs uploading separately.
-
-After installing, activate the module in a world using Foundryborne Daggerheart. A GM entering the world automatically creates the **Underwood: Menagerie of Mayhem #1** world Actor compendium.
-
-## Finish publishing the ZIP
-
-1. Open [Add file → Upload files](https://github.com/CaramelKhorne/underwood-menagerie-vol1/upload/main) on this repository.
-2. Upload the prebuilt file named exactly `underwood-menagerie-vol1-v1.0.2.zip`, without renaming it.
-3. Commit the upload to `main`.
-4. Then install by manifest URL above.
-
-The ZIP contains `underwood-menagerie-vol1/module.json`, alongside `scripts/import.mjs`, `data/adversaries.json`, and `art/`. The contained folder and module ID match exactly.
-
-## Notes
-
-- On first activation, the module imports only missing adversaries, preserving any edits to existing compendium actors.
-- Manual reimport (GM browser console): `await game.menagerieOfMayhem.importMissing()`
-- Artwork and rules text remain credited to the original creators. A public GitHub repository allows others to access files; possessing a PDF does not necessarily confer redistribution rights.
-- Not verified in a live Foundry installation; perform a test import before a game session.
-
-## Version 1.0.2 — Missing-adversary fix
-
-Seven adversaries were present in the 1.0.1 package but failed Foundryborne schema validation because the Very Close attack-range ID was `veryclose` rather than the required `veryClose`: **Grinning Wolfrider, Umbral Huntmaster, Blood Mage: Abomination, Ooze Cube, Young Thorn Dragon: Snarling Sadist, Terror of the Depths, God-King**.
-
-Update the module in Foundry, relaunch the Daggerheart world as GM, and the existing importer will add any absent actors to the world compendium without replacing the actors already there. No compendium deletion is required.
+The original publications are by Jay Ledbetter and other credited contributors. See CREDITS.md. This conversion is unofficial and not endorsed by Darrington Press or Critical Role. Confirm copyright permissions before redistributing books or art through a public repository.

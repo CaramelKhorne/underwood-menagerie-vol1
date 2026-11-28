@@ -1,26 +1,19 @@
 {
-  "id": "underwood-menagerie-vol1",
-  "title": "Underwood: Menagerie of Mayhem #1",
-  "description": "35 adversaries from Mike Underwood's Menagerie of Mayhem #1 for Foundryborne Daggerheart, with native actor features and transparent tokens. Version 1.0.2 fixes seven Very Close-range adversaries missing from earlier imports.",
-  "version": "1.0.2",
+  "id": "fear-me-and-my-army",
+  "title": "Fear Me! — Villains and My Army",
+  "description": "103 native Foundryborne Daggerheart adversaries from Jaybird Games Fear Me! and And My Army: villains, lieutenants, segmented colossus, faction troops and generic templates, with portraits and transparent PNG tokens.",
+  "version": "1.0.0",
   "authors": [
     {
-      "name": "Mike Underwood",
+      "name": "Jay Ledbetter / Jaybird Games",
       "flags": {
-        "note": "Original adversary design and writing"
-      }
-    },
-    {
-      "name": "Foundryborne community conversion",
-      "flags": {
-        "note": "Unofficial personal-use Foundry conversion"
+        "note": "Original book design and writing"
       }
     }
   ],
   "compatibility": {
-    "minimum": "14.364",
-    "verified": "14.370",
-    "maximum": "14"
+    "minimum": "14",
+    "verified": "14"
   },
   "relationships": {
     "systems": [
@@ -36,12 +29,7 @@
   "esmodules": [
     "scripts/import.mjs"
   ],
-  "flags": {
-    "underwood-menagerie-vol1": {
-      "source": "Menagerie of Mayhem #1 by Mike Underwood"
-    }
-  },
-  "url": "https://github.com/CaramelKhorne/underwood-menagerie-vol1",
-  "manifest": "https://raw.githubusercontent.com/CaramelKhorne/underwood-menagerie-vol1/main/module.json",
-  "download": "https://raw.githubusercontent.com/CaramelKhorne/underwood-menagerie-vol1/main/underwood-menagerie-vol1-v1.0.2.zip"
+  "url": "https://github.com/CaramelKhorne/underwood-menagerie-vol1/tree/fear-me-and-my-army",
+  "manifest": "https://raw.githubusercontent.com/CaramelKhorne/underwood-menagerie-vol1/fear-me-and-my-army/module.json",
+  "download": "https://raw.githubusercontent.com/CaramelKhorne/underwood-menagerie-vol1/fear-me-and-my-army/fear-me-and-my-army-v1.0.0.zip"
 }
